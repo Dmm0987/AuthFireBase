@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "455428788221",
+    "project_id": "atvauth-5f481",
+    "storage_bucket": "atvauth-5f481.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455428788221:android:129b26f33236b519dc5394",
+        "android_client_info": {
+          "package_name": "com.diogo.atvFire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGdXLmRd_ol93bcmuPQmtZLSGdx7k59zM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
